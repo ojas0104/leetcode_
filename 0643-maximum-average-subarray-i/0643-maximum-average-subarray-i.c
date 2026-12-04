@@ -1,11 +1,4 @@
-/**
- * Definition for singly-linked list.
- * struct ListNode {
- *     int val;
- *     struct ListNode *next;
- * };
- */
-struct ListNode* oddEvenList(struct ListNode* head) {
+double findMaxAverage(int* nums, int numsSize, int k) {
     
 }
 
